@@ -2,10 +2,10 @@
 // for文を使って二乗を求める関数
 function square(n: number): number {
     let result = 0;
-    for (let i = 0; i < n; i++) {
-      result += n;
+    for (let i = 0; i < n; i++) {// n回ループを回す
+      result += n;// result に n を加算
     }
-    return result;
+    return result;// 最終的な二乗の値を返す
 }
 
   // 実行例
