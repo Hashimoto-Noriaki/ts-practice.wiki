@@ -1,3 +1,11 @@
+forの条件
+```ts
+for (初期化; 条件; 更新) {
+    // 繰り返し実行される処理
+}
+```
+
+
 ```ts
 // for文を使って二乗を求める関数
 function square(n: number): number {
