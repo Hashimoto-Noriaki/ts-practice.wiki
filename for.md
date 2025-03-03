@@ -1,0 +1,26 @@
+```ts
+// for文を使って二乗を求める関数
+function square(n: number): number {
+    let result = 0;
+    for (let i = 0; i < n; i++) {
+      result += n;
+    }
+    return result;
+}
+
+  // 実行例
+  console.log("実行結果:");
+  console.log(`3の二乗: ${square(3)}`); // 9
+  console.log(`5の二乗: ${square(5)}`); // 25
+  console.log(`10の二乗: ${square(10)}`); // 100
+```
+```
+npx ts-node src/index.ts 
+
+実行結果:
+3の二乗: 9
+5の二乗: 25
+
+```
+
+
